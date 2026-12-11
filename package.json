@@ -1,0 +1,46 @@
+{
+  "name": "strapi-plugin-content-audit-log",
+  "version": "1.0.0",
+  "description": "Read-only audit trail for Strapi v4: records content, media and login activity, with retention.",
+  "keywords": [
+    "strapi",
+    "strapi-plugin",
+    "strapi-v4",
+    "audit",
+    "audit-log",
+    "audit-trail",
+    "activity-log",
+    "security"
+  ],
+  "license": "MIT",
+  "author": "dataorchestration",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dataorchestration/strapi-plugin-content-audit-log.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dataorchestration/strapi-plugin-content-audit-log/issues"
+  },
+  "homepage": "https://github.com/dataorchestration/strapi-plugin-content-audit-log#readme",
+  "main": "strapi-server.js",
+  "files": [
+    "server",
+    "strapi-server.js",
+    "README.md",
+    "TECHNICAL.md",
+    "LICENSE"
+  ],
+  "strapi": {
+    "name": "content-audit-log",
+    "displayName": "Content Audit Log",
+    "description": "Records content, media and login activity in a read-only log.",
+    "kind": "plugin"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^4.12.1"
+  },
+  "engines": {
+    "node": ">=16.0.0 <=20.x.x",
+    "npm": ">=6.0.0"
+  }
+}

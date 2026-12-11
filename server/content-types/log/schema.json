@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "content_audit_log_entries",
+  "info": {
+    "singularName": "log",
+    "pluralName": "logs",
+    "displayName": "Audit Log",
+    "description": "Read-only record of content and media changes"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {
+    "content-type-builder": {
+      "visible": false
+    }
+  },
+  "attributes": {
+    "action": {
+      "type": "string",
+      "required": true
+    },
+    "model": {
+      "type": "string"
+    },
+    "entryId": {
+      "type": "string"
+    },
+    "userId": {
+      "type": "string"
+    },
+    "username": {
+      "type": "string"
+    },
+    "userType": {
+      "type": "enumeration",
+      "enum": ["admin", "users-permissions", "api-token", "system", "anonymous"]
+    },
+    "ip": {
+      "type": "string"
+    },
+    "method": {
+      "type": "string"
+    },
+    "route": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "json"
+    }
+  }
+}
